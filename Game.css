@@ -1,0 +1,167 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#74ebd5,#9face6);
+    min-height:100vh;
+    transition:.4s;
+    user-select:none;
+}
+
+.game-container{
+    max-width:700px;
+    margin:40px auto;
+    padding:30px;
+    background:rgba(255,255,255,.95);
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+    transition:.4s;
+}
+
+h1{
+    font-size:40px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+#target-color{
+    font-weight:bold;
+    color:#ff4d4d;
+    font-size:28px;
+}
+
+.color-grid{
+    display:grid;
+    grid-template-columns:repeat(4,75px);
+    gap:10px;
+    justify-content:center;
+    margin:20px 0;
+}
+
+.color-box{
+    width:75px;
+    height:75px;
+    border-radius:15px;
+    cursor:pointer;
+    border:3px solid white;
+    box-shadow:0 6px 12px rgba(0,0,0,.25);
+    transition:.25s;
+}
+
+.color-box:hover{
+    transform:scale(1.12);
+    box-shadow:0 10px 20px rgba(0,0,0,.35);
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-4px);
+}
+
+.btn{
+    min-width:150px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px) scale(1.05);
+}
+
+#playAgainBtn{
+    display:none;
+}
+
+.dark-mode{
+    background:#222;
+}
+
+.dark-mode .game-container{
+    background:#111;
+    color:white;
+}
+
+.dark-mode .card{
+    background:#2d2d2d;
+    color:white;
+}
+
+.dark-mode #target-color{
+    color:#00ff88;
+}
+
+.dark-mode .color-box{
+    border:3px solid #444;
+}
+
+@media(max-width:768px){
+
+    .game-container{
+        width:95%;
+        padding:20px;
+    }
+
+    .color-grid{
+        grid-template-columns:repeat(4,70px);
+        gap:12px;
+    }
+
+    .color-box{
+        width:70px;
+        height:70px;
+    }
+
+    h1{
+        font-size:32px;
+    }
+
+    #target-color{
+        font-size:24px;
+    }
+
+    .btn{
+        width:100%;
+        margin-top:10px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .color-grid{
+        grid-template-columns:repeat(4,60px);
+    }
+
+    .color-box{
+        width:60px;
+        height:60px;
+    }
+
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+    transition:all 0.3s ease;
+    cursor:pointer;
+    box-shadow:0 4px 10px rgba(0,0,0,0.30);
+}
+
+.card:hover{
+    transform:translateY(-6px) scale(1.05);
+    box-shadow:0 0 25px rgba(0,123,255,0.6);
+}
+
+.dark-mode .card:hover{
+    box-shadow:0 0 25px rgba(0,255,136,0.7);
+}
